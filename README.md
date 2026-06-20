@@ -34,3 +34,7 @@ Bundle file: `packages/main/dist/index.js` contains **duplicated** `moment.js`.
 - `main`
   - in development version of bundle: `moment.js` is included (could be `vendor.js`)
   - in production version of bundle: `moment.js` is included (could be `vendor.js`)
+
+## License
+
+[The MIT License](http://piecioshka.mit-license.org) @ 2026
