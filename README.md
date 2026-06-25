@@ -37,4 +37,4 @@ Bundle file: `packages/main/dist/index.js` contains **duplicated** `moment.js`.
 
 ## License
 
-[The MIT License](http://piecioshka.mit-license.org) @ 2026
+[The MIT License](https://piecioshka.mit-license.org) @ 2026
